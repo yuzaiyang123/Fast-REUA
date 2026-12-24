@@ -5,7 +5,6 @@
 [![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/#fileId=https://huggingface.co/datasets/yuzaiyangy/cityanchor-reua-eval/blob/main/CityAnchor_Colab_Inference.ipynb)
 [![Hugging Face Package](https://img.shields.io/badge/%F0%9F%A4%97%20Hugging%20Face-Inference%20Code%20%26%20Frozen%20Package-ffc107)](https://huggingface.co/datasets/yuzaiyangy/cityanchor-reua-eval)
 [![Task](https://img.shields.io/badge/Task-City--Scale%203D%20Grounding%20%26%20Reasoning-2563eb)](#quantitative-comparisons)
-[![Latency](https://img.shields.io/badge/Latency-~0.48s%E2%80%930.57s%20%2F%20query-16a34a)](#quantitative-comparisons)
 
 </div>
 
