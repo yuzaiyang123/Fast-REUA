@@ -38,7 +38,7 @@
 | CityVG [[6]](#references) | ACL'26 | Agent | 55.38 / 50.92 | 57.68 / 53.52 | 44.29 / 38.65 | 50.67 / 47.17 |
 | WCLONet [[7]](#references) | AAAI'27 | MLLM | 54.97 / 49.91 | 56.72 / 53.82 | 45.70 / 39.46 | 52.59 / 46.57 |
 | CitySTAR [[8]](#references) | NeurIPS'26 | Agent | <u>72.54</u> / <u>71.68</u> | <u>82.67</u> / <u>80.68</u> | <u>62.60</u> / <u>61.07</u> | <u>56.52</u> / <u>53.04</u> |
-| **Fast-REUA (Ours)** | — | **Agent** | **74.27** / **72.37** | **88.25** / **86.65** | **67.18** / **63.36** | **68.70** / **66.09** |
+| **Fast-REUA (Ours)** | — | **Agent** | **79.45** / **76.68** | **89.44** / **87.05** | **70.99** / **67.94** | **73.04** / **70.43** |
 
 ### Table 2: City-Scale 3D Reasoning (Point-Level `mIoU`)
 
@@ -49,7 +49,7 @@ Fast-REUA produces point-level 3D reasoning segmentation masks and 3D grounding 
 | CityRefer [[4]](#references) | NeurIPS'23 | Task-S | 17.63 | 14.92 |
 | CityAnchor [[5]](#references) | ICLR'25 | MLLM | 20.76 | 17.85 |
 | WCLONet [[7]](#references) | AAAI'27 | MLLM | <u>41.65</u> | <u>38.46</u> |
-| **Fast-REUA (Ours)** | — | **Agent** | **68.50** | **62.45** |
+| **Fast-REUA (Ours)** | — | **Agent** | **71.51** | **66.73** |
 
 ---
 
@@ -140,7 +140,7 @@ Click **[Open in Google Colab](https://colab.research.google.com/#fileId=https:/
 All inference code (`eval_cityanchor.py`) and frozen evaluation artifacts are hosted at [`yuzaiyangy/cityanchor-reua-eval`](https://huggingface.co/datasets/yuzaiyangy/cityanchor-reua-eval):
 
 ```bash
-pip install -q "transformers==5.17.0" "peft>=0.18.0" "accelerate>=1.10.0" \
+pip install -q "transformers==5.17.0" "accelerate>=1.10.0" \
     "safetensors>=0.6.0" "huggingface_hub>=1.0.0" "flash-linear-attention==0.5.2" \
     einops pillow scipy opencv-python-headless
 
