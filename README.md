@@ -2,7 +2,7 @@
 
 # Fast-REUA: Fast Reasoning-Use Agent for 3D City-Scale Reasoning
 
-[![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/#fileId=https://huggingface.co/datasets/yuzaiyangy/cityanchor-reua-eval/blob/main/CityAnchor_Colab_Inference.ipynb)
+[![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/#fileId=https://huggingface.co/datasets/yuzaiyangy/cityanchor-reua-eval/blob/main/Fast_REUA_CityAnchor_Colab.ipynb)
 [![Hugging Face Package](https://img.shields.io/badge/%F0%9F%A4%97%20Hugging%20Face-Inference%20Code%20%26%20Frozen%20Package-ffc107)](https://huggingface.co/datasets/yuzaiyangy/cityanchor-reua-eval)
 [![Task](https://img.shields.io/badge/Task-City--Scale%203D%20Grounding%20%26%20Reasoning-2563eb)](#quantitative-comparisons)
 
@@ -15,7 +15,7 @@
 > [!IMPORTANT]
 > **Current Open-Source Scope (`CityAnchor` Inference & Interactive Active-Camera Demo):**  
 > We currently open-source the **unified single-model inference evaluation and interactive active-camera visualization on `CityAnchor` (`CityAnchor-NO` & `CityAnchor-ND`)**:
-> - **▶️ [Run & Inspect Online in Google Colab](https://colab.research.google.com/#fileId=https://huggingface.co/datasets/yuzaiyangy/cityanchor-reua-eval/blob/main/CityAnchor_Colab_Inference.ipynb)** — Pre-populated with complete `Tesla T4` execution logs (zero-wait preview upon opening), while allowing one-click live GPU re-execution and interactive switching across queries to visualize the active camera's step-by-step approach.
+> - **▶️ [Run & Inspect Online in Google Colab](https://colab.research.google.com/#fileId=https://huggingface.co/datasets/yuzaiyangy/cityanchor-reua-eval/blob/main/Fast_REUA_CityAnchor_Colab.ipynb)** — Pre-populated with complete `Tesla T4` execution logs (zero-wait preview upon opening), while allowing one-click live GPU re-execution and interactive switching across queries to visualize the active camera's step-by-step approach.
 > - **🤗 [Pull Inference Code & Frozen Runtime from Hugging Face](https://huggingface.co/datasets/yuzaiyangy/cityanchor-reua-eval)** — Hosts the standalone inference script (`eval_cityanchor.py`) and sealed inference-only runtime artifacts (`2.5 GB`), fetched automatically by Colab or local evaluation.
 
 **Fast-REUA** formulates city-scale 3D language understanding as a **closed-loop Active Vision** process driven by a fast **Reasoning-Use Agent**. Instead of passively processing millions of urban 3D points in an open-loop pass, Fast-REUA screens full-block proposals via a continuous-coverage value network, dynamically shifts and zooms its virtual camera onto landmark-anchored local neighborhoods, terminates confident targets early ($\pi_{0.6}$ early stopping) while disambiguating close competitors side by side, and outputs **both the 3D Grounding Bounding Box and the full-resolution (~2.87M points/scene) 3D Point-Level Reasoning Mask in a single sub-second pass**.
@@ -55,7 +55,7 @@ Fast-REUA produces point-level 3D reasoning segmentation masks and 3D grounding 
 
 ## 🎥 Closed-Loop Active Camera Trajectory Visualization
 
-Below are the **4 interactive visualization cases across 2 city blocks** (`Scene 10` in `CityAnchor-NO` and `Scene 02` in `CityAnchor-ND`) included at the end of our [Google Colab Notebook](https://colab.research.google.com/#fileId=https://huggingface.co/datasets/yuzaiyangy/cityanchor-reua-eval/blob/main/CityAnchor_Colab_Inference.ipynb), illustrating how our virtual camera progressively narrows its field of view from a **490m × 490m urban block** down to **local reference landmarks**, performs **value-guided continuous physical zoom**, and outputs **joint 3D box & 3D point-level masks**:
+Below are the **4 interactive visualization cases across 2 city blocks** (`Scene 10` in `CityAnchor-NO` and `Scene 02` in `CityAnchor-ND`) included at the end of our [Google Colab Notebook](https://colab.research.google.com/#fileId=https://huggingface.co/datasets/yuzaiyangy/cityanchor-reua-eval/blob/main/Fast_REUA_CityAnchor_Colab.ipynb), illustrating how our virtual camera progressively narrows its field of view from a **490m × 490m urban block** down to **local reference landmarks**, performs **value-guided continuous physical zoom**, and outputs **joint 3D box & 3D point-level masks**:
 
 ### Case 1 — `CityAnchor-NO` | `Scene 10` | `Vehicle`
 > **Query:** *"A red car is parked under a tree next to a low building with a red roof and white walls."*
@@ -132,7 +132,7 @@ Below are the **4 interactive visualization cases across 2 city blocks** (`Scene
 ## 🚀 Quick Start (`CityAnchor` Inference)
 
 ### Option 1: Zero-Setup Online Reproduction & Visualization (Recommended)
-Click **[Open in Google Colab](https://colab.research.google.com/#fileId=https://huggingface.co/datasets/yuzaiyangy/cityanchor-reua-eval/blob/main/CityAnchor_Colab_Inference.ipynb)** to:
+Click **[Open in Google Colab](https://colab.research.google.com/#fileId=https://huggingface.co/datasets/yuzaiyangy/cityanchor-reua-eval/blob/main/Fast_REUA_CityAnchor_Colab.ipynb)** to:
 1. Inspect the pre-saved `Tesla T4` full benchmark logs (`CityAnchor-NO` & `CityAnchor-ND`) and interactive visualization output immediately with zero waiting;
 2. Run **Cell 1 &rarr; Cell 3** to load frozen weights once into GPU memory, then run **Cell 4 (`CityAnchor-NO`)**, **Cell 5 (`CityAnchor-ND`)**, or switch queries interactively in **Cell 6**.
 
